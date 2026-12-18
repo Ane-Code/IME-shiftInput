@@ -1,0 +1,11 @@
+[18:32:07.440] === start ===
+[18:32:07.442] layouts cn=0x8040804 en=0x4090409
+[18:32:07.442] initial mode=0
+[18:32:07.442] hook=0x63E056F
+[18:32:07.442] evt=0x5B0A0F
+[18:32:31.531] apply mode=0 target=0x8040804
+[18:32:31.633] apply mode=0 target=0x8040804
+[18:32:31.884] apply mode=0 target=0x8040804
+[18:32:40.827] apply mode=0 target=0x8040804
+[18:32:40.932] apply mode=0 target=0x8040804
+[18:32:41.183] apply mode=0 target=0x8040804

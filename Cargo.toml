@@ -1,0 +1,20 @@
+[package]
+name = "ime-shift"
+version = "0.2.0"
+edition = "2021"
+description = "Lone Shift tap switches Windows input layout between Chinese (0804) and English (0409)"
+license = "MIT"
+repository = "https://github.com/<your-name>/ime-shift"
+
+[[bin]]
+name = "ime-shift"
+path = "src/main.rs"
+
+[dependencies]
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
