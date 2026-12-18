@@ -26,18 +26,9 @@ when you alt-tab between applications.
 - 不注入进程、不修改注册表（除自启项）、不需要管理员权限
 - 只有一个 exe，无控制台窗口，双击即用
 
-## 原理
-
-与 [Rpeng666/IME-Controller](https://github.com/Rpeng666/IME-Controller) 相同：
-
-1. `SetWinEventHook(EVENT_SYSTEM_FOREGROUND)` 监听前台窗口切换；
-2. `ActivateKeyboardLayout(target, KLF_SETFORPROCESS)` + `PostMessage(HWND_BROADCAST, WM_INPUTLANGCHANGEREQUEST)` 广播布局；
-3. 目标布局：中文 `00000804`、英文 `00000409`（由 `LoadKeyboardLayout` 按需加载，无需事先安装英文输入法）；
-4. Shift 检测使用 `WH_KEYBOARD_LL` 低级键盘钩子，并加 `GetAsyncKeyState` 轮询兜底。
-
 ## 使用
 
-1. 下载 `ime-shift.exe`，双击运行（无窗口，托盘出现 `中` 图标）。
+1. 下载 `ime-shift.exe`，双击运行（无窗口，托盘出现 `ENG` 图标）。
 2. 单独按一下 Shift：中文 ↔ ENG。
 3. 托盘左键：切换；右键菜单：切换到 ENG/中文、开机自启、暂停锁定、退出。
 4. 新图标默认在任务栏 `^` 折叠区里，把它拖到任务栏即可常显。
